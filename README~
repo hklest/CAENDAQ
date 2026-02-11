@@ -1,0 +1,6 @@
+Installation order if doing it from scratch:
+
+CAENVMElib
+CAENComm
+CAENDigitizer
+wavedump

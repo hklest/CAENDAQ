@@ -1,0 +1,26 @@
+# secrets / creds
+token
+*.token
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+.env.*
+
+# build artifacts
+*.o
+*.so
+*.a
+*.ko
+*.mod
+*.mod.c
+*.cmd
+*.symvers
+Module.markers
+modules.order
+*.log
+
+# editor/OS
+.DS_Store
+*.swp
